@@ -1,2 +1,3 @@
-[Home](Home)
-[Providers](Providers)
+- [Home](Home)
+- [Providers](Providers)
+- [Config](Config)
