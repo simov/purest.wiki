@@ -1,6 +1,26 @@
 
-## Providers
+## 100+ Providers
 
+1. Search for your provider in the list below<br>
+
+  > Each provider's header is a link to that provider's official developer website
+
+2. In case your provider is missing, you should either:
+  - [Define new provider][create-new-provider] and add it to your instance manually
+  - Define it in the [config/providers.json][purest-providers] file, and submit a PR about it
+
+3. In case some path alias is missing, or if you don't like the pre-defined name, or you want to add specific options for an endpoint:
+  - [Extend the provider][extend-existing-provider] with your own configuration
+  - If you think your configuration is worth sharing with the others, add it to the [config/providers.json][purest-providers] file and submit a PR about it
+
+
+---
+
+
+#### [23andme](https://api.23andme.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.23andme.com` | *`[version]/{endpoint}`*<br><br>*`{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [500px](http://developers.500px.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -13,10 +33,18 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://restapi.actonsoftware.com` | *`api/[version]/{endpoint}`*<br><br>*`{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [amazon](http://login.amazon.com/documentation)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.amazon.com` | *`{endpoint}`*<br><br>*`auth/o2/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [angellist](https://angel.co/api)
 Domain | Path | API
 :--- | :--- | :---
 `https://api.angel.co` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [appnet](https://developers.app.net)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.app.net` | *`{endpoint}`*<br><br> | __default<br><br>
 #### [asana](https://asana.com/developers)
 Domain | Path | API
 :--- | :--- | :---
@@ -28,8 +56,16 @@ Domain | Path | API
 #### [basecamp](https://github.com/basecamp/bcx-api)
 Domain | Path | API
 :--- | :--- | :---
-`https://basecamp.com` | *`[path]/api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+`https://basecamp.com` | *`[subpath]/api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
 `https://launchpad.37signals.com` | *`{endpoint}.[type]`*<br><br>*`authorization/{endpoint}`*<br><br> | id<br><br>oauth<br><br>
+#### [beatport](https://oauth-api.beatport.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://oauth-api.beatport.com` | *`catalog/[version]/{endpoint}`*<br><br>*`identity/[version]/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [beatsmusic](https://developer.beatsmusic.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://partner.api.beatsmusic.com` | *`[version]/api/{endpoint}`*<br><br>*`[version]/oauth2/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [bitly](http://dev.bitly.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -50,6 +86,10 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.bufferapp.com` | *`[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [campaignmonitor](https://www.campaignmonitor.com/api)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.createsend.com` | *`api/[version]/{endpoint}.[type]`*<br><br>*`oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [cheddar](https://cheddarapp.com/developer)
 Domain | Path | API
 :--- | :--- | :---
@@ -63,6 +103,18 @@ Domain | Path | API
 :--- | :--- | :---
 `https://api.coinbase.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 `https://www.coinbase.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
+#### [constantcontact](https://developer.constantcontact.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.constantcontact.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [copy](https://developers.copy.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.copy.com` | *`rest/{endpoint}`*<br><br> | __default<br><br>
+#### [coursera](https://tech.coursera.org)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.coursera.org` | *`api/{endpoint}.[version]`*<br><br> | __default<br><br>
 #### [dailymile](http://www.dailymile.com/api/documentation)
 Domain | Path | API
 :--- | :--- | :---
@@ -75,6 +127,10 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `http://api.deezer.com` | *`{endpoint}`*<br><br> | __default<br><br>
+#### [delivery](https://developers.delivery.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.delivery.com` | *`{endpoint}`*<br><br>*`third_party/access_{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [deviantart](https://www.deviantart.com/developers/)
 Domain | Path | API
 :--- | :--- | :---
@@ -84,27 +140,64 @@ Domain | Path | API
 :--- | :--- | :---
 `https://api.digitalocean.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 `https://cloud.digitalocean.com` | *`[version]/oauth/{endpoint}`*<br><br> | oauth<br><br>
+#### [discogs](http://www.discogs.com/developers)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.discogs.com` | *`{endpoint}`*<br><br>*`oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [disqus](https://disqus.com/api/docs)
 Domain | Path | API
 :--- | :--- | :---
 `https://disqus.com` | *`api/[version]/{endpoint}.[type]`*<br><br>*`api/oauth/[version]/access_{endpoint}/`*<br><br> | __default<br><br>oauth<br><br>
+#### [dribbble](http://developer.dribbble.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.dribbble.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 #### [dropbox](https://www.dropbox.com/developers)
 Domain | Path | API
 :--- | :--- | :---
 `https://api.dropbox.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 `https://api-content.dropbox.com` | *`[version]/{endpoint}`*<br><br> | files, api-content<br><br>
+#### [echosign](https://secure.echosign.com/public/docs/restapi/v3)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.echosign.com` | *`api/rest/[version]/{endpoint}`*<br><br> | __default<br><br>
+`https://secure.echosign.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
 #### [edmodo](https://developers.edmodo.com)
 Domain | Path | API
 :--- | :--- | :---
 `https://api.edmodo.com` | *`{endpoint}`*<br><br>*`oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [elance](https://www.elance.com/q/api2)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.elance.com` | *`api2/{endpoint}`*<br><br>*`api2/oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [etsy](https://www.etsy.com/developers)
+Domain | Path | API
+:--- | :--- | :---
+`https://openapi.etsy.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 #### [eventbrite](http://developer.eventbrite.com)
 Domain | Path | API
 :--- | :--- | :---
 `https://www.eventbriteapi.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [everyplay](https://developers.everyplay.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.everyplay.com` | *`{endpoint}`*<br><br>*`oauth2/access_{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [eyeem](https://www.eyeem.com/developers)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.eyeem.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 #### [facebook](https://developers.facebook.com)
 Domain | Path | API
 :--- | :--- | :---
 `https://graph.facebook.com` | *`{endpoint}`*<br><br>*`oauth/access_{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [familysearch](https://familysearch.org/developers)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain]familysearch.org` | *`platform/{endpoint}`*<br><br> | __default<br><br>
+#### [feedly](https://developer.feedly.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain].feedly.com` | *`[version]/{endpoint}`*<br><br>*`[version]/auth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [fitbit](http://dev.fitbit.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -154,7 +247,7 @@ Domain | Path | API
 #### [harvest](https://github.com/harvesthq/api)
 Domain | Path | API
 :--- | :--- | :---
-`https://[domain].harvestapp.com` | *`{endpoint}`*<br><br> | __default<br><br>
+`https://[subdomain].harvestapp.com` | *`{endpoint}`*<br><br> | __default<br><br>
 `https://api.harvestapp.com` | *`oauth2/{endpoint}`*<br><br> | oauth<br><br>
 #### [heroku](https://devcenter.heroku.com/categories/platform-api)
 Domain | Path | API
@@ -185,7 +278,7 @@ Domain | Path | API
 #### [mailchimp](https://apidocs.mailchimp.com)
 Domain | Path | API
 :--- | :--- | :---
-`https://[domain].api.mailchimp.com` | *`[version]/{endpoint}.[type]`*<br><br>*`export/[version]/{endpoint}`*<br><br> | __default<br><br>export<br><br>
+`https://[subdomain].api.mailchimp.com` | *`[version]/{endpoint}.[type]`*<br><br>*`export/[version]/{endpoint}`*<br><br> | __default<br><br>export<br><br>
 `https://login.mailchimp.com` | *`oauth2/{endpoint}`*<br><br> | oauth<br><br>
 #### [mailgun](http://documentation.mailgun.com/)
 Domain | Path | API
@@ -249,7 +342,7 @@ Domain | Path | API
 #### [salesforce](https://developer.salesforce.com)
 Domain | Path | API
 :--- | :--- | :---
-`https://[domain].salesforce.com` | *`{endpoint}`*<br><br>*`services/data/[version]/{endpoint}`*<br><br> | __default<br><br>services<br><br>
+`https://[subdomain].salesforce.com` | *`{endpoint}`*<br><br>*`services/data/[version]/{endpoint}`*<br><br> | __default<br><br>services<br><br>
 `https://login.salesforce.com` | *`services/oauth2/{endpoint}`*<br><br> | oauth<br><br>
 #### [sendgrid](http://sendgrid.com/docs/)
 Domain | Path | API
@@ -258,7 +351,7 @@ Domain | Path | API
 #### [shopify](https://docs.shopify.com/api)
 Domain | Path | API
 :--- | :--- | :---
-`https://[domain].myshopify.com` | *`{endpoint}.[type]`*<br><br> | __default<br><br>
+`https://[subdomain].myshopify.com` | *`{endpoint}.[type]`*<br><br> | __default<br><br>
 #### [skyrock](http://www.skyrock.com/developer)
 Domain | Path | API
 :--- | :--- | :---
@@ -284,6 +377,10 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.stocktwits.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [stormz](http://developer.stormz.me)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.stormz.me` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 #### [strava](http://strava.github.io/api)
 Domain | Path | API
 :--- | :--- | :---
@@ -326,6 +423,10 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.vk.com` | *`method/{endpoint}`*<br><br> | __default<br><br>
+#### [weibo](http://open.weibo.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.weibo.com` | *`[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
 #### [wikimapia](http://wikimapia.org/api)
 Domain | Path | API
 :--- | :--- | :---
@@ -348,4 +449,9 @@ Domain | Path | API
 #### [zendesk](https://developer.zendesk.com)
 Domain | Path | API
 :--- | :--- | :---
-`https://[domain].zendesk.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+`https://[subdomain].zendesk.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+
+
+  [purest-providers]: https://github.com/simov/purest/blob/master/config/providers.json
+  [create-new-provider]: https://github.com/simov/purest#create-new-provider
+  [extend-existing-provider]: https://github.com/simov/purest#extend-existing-provider
