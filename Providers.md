@@ -1,5 +1,5 @@
 
-## 100+ Providers
+## 100+ Supported Providers
 
 1. Search for your provider in the list below<br>
 
@@ -161,7 +161,7 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.echosign.com` | *`api/rest/[version]/{endpoint}`*<br><br> | __default<br><br>
-`https://secure.echosign.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
+`https://secure.echosign.com` | *`oauth/refresh`*<br><br> | oauth<br><br>
 #### [edmodo](https://developers.edmodo.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -220,6 +220,14 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.foursquare.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [freshbooks](https://www.freshbooks.com/developers)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain].freshbooks.com` | *`api/[version]/xml-in`*<br><br> | __default<br><br>
+#### [geeklist](http://hackers.geekli.st)
+Domain | Path | API
+:--- | :--- | :---
+`http://api.geekli.st` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 #### [getpocket](http://getpocket.com/developer)
 Domain | Path | API
 :--- | :--- | :---
@@ -228,11 +236,19 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.github.com` | *`{endpoint}`*<br><br> | __default<br><br>
+#### [gitlab](http://doc.gitlab.com/ce/api)
+Domain | Path | API
+:--- | :--- | :---
+`https://gitlab.com` | *`api/[version]/{endpoint}`*<br><br>*`oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [gitter](https://developer.gitter.im)
 Domain | Path | API
 :--- | :--- | :---
 `https://api.gitter.im` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 `https://stream.gitter.im` | *`[version]/{endpoint}`*<br><br> | stream<br><br>
+#### [goodreads](https://www.goodreads.com/api)
+Domain | Path | API
+:--- | :--- | :---
+`https://www.goodreads.com` | *`{endpoint}`*<br><br> | __default<br><br>
 #### [google](https://developers.google.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -266,6 +282,11 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://jawbone.com` | *`nudge/api/[version]/{endpoint}`*<br><br>*`auth/oauth2/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [kakao](https://developers.kakao.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://kapi.kakao.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+`https://kauth.kakao.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
 #### [linkedin](https://developer.linkedin.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -284,14 +305,27 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.mailgun.net` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [mapmyfitness](https://developer.underarmour.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://oauth2-api.mapmyapi.com` | *`[version]/{endpoint}`*<br><br>*`[version]/oauth2/uacf/access_{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [mandrill](https://mandrillapp.com/api/docs/)
 Domain | Path | API
 :--- | :--- | :---
 `https://mandrillapp.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [meetup](http://www.meetup.com/meetup_api)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.meetup.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+`https://secure.meetup.com` | *`oauth2/access`*<br><br> | oauth<br><br>
 #### [mixcloud](https://www.mixcloud.com/developers)
 Domain | Path | API
 :--- | :--- | :---
 `https://api.mixcloud.com` | *`{endpoint}`*<br><br> | __default<br><br>
+#### [moves](https://dev.moves-app.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.moves-app.com` | *`api/[version]/{endpoint}`*<br><br>*`oauth/[version]/access_{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [odesk](https://developers.odesk.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -312,6 +346,10 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.pipelinedeals.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [plurk](http://www.plurk.com/API)
+Domain | Path | API
+:--- | :--- | :---
+`http://www.plurk.com` | *`APP/{endpoint}`*<br><br> | __default<br><br>
 #### [podio](https://developers.podio.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -348,6 +386,11 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.sendgrid.com` | *`api/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [shoeboxed](https://github.com/Shoeboxed/api)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.shoeboxed.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+`https://id.shoeboxed.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
 #### [shopify](https://docs.shopify.com/api)
 Domain | Path | API
 :--- | :--- | :---
@@ -360,6 +403,14 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://slack.com` | *`api/{endpoint}`*<br><br> | __default<br><br>
+#### [slice](https://developer.slice.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.slice.com` | *`api/[version]/{endpoint}`*<br><br>*`oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [socrata](http://dev.socrata.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain]` | *`api/{endpoint}.[type]`*<br><br> | __default<br><br>
 #### [soundcloud](https://developers.soundcloud.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -369,6 +420,10 @@ Domain | Path | API
 :--- | :--- | :---
 `https://api.spotify.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 `https://accounts.spotify.com` | *`api/{endpoint}`*<br><br> | oauth<br><br>
+#### [square](https://connect.squareup.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://connect.squareup.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 #### [stackexchange](https://api.stackexchange.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -390,6 +445,22 @@ Domain | Path | API
 :--- | :--- | :---
 `https://api.stripe.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
 `https://connect.stripe.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
+#### [surveygizmo](http://apihelp.surveygizmo.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://restapi.surveygizmo.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [surveymonkey](https://developer.surveymonkey.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.surveymonkey.net` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [thingiverse](http://www.thingiverse.com/developers)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.thingiverse.com` | *`{endpoint}`*<br><br> | __default<br><br>
+#### [trakt](http://docs.trakt.apiary.io)
+Domain | Path | API
+:--- | :--- | :---
+`https://api-v2launch.trakt.tv` | *`{endpoint}`*<br><br>*`oauth/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [traxo](https://developer.traxo.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -415,6 +486,27 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://api.twitter.com` | *`[version]/{endpoint}.[type]`*<br><br>*`oauth2/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [uber](https://developer.uber.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain].uber.com` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+`https://login.uber.com` | *`oauth/{endpoint}`*<br><br> | oauth<br><br>
+#### [underarmour](https://developer.underarmour.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.ua.com` | *`[version]/{endpoint}`*<br><br>*`[version]/oauth2/uacf/access_{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
+#### [upwork](https://developers.upwork.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://www.upwork.com` | *`api/{endpoint}.[type]`*<br><br>*`api/auth/[version]/{endpoint}.[type]`*<br><br>*`api/profiles/[version]/{endpoint}.[type]`*<br><br>*`api/hr/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>auth<br><br>profiles<br><br>hr<br><br>
+#### [uservoice](https://developer.uservoice.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain].uservoice.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [vend](https://developers.vendhq.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://[subdomain].vendhq.com` | *`api/{endpoint}`*<br><br>*`api/1.0/{endpoint}`*<br><br> | __default<br><br>oauth<br><br>
 #### [vimeo](https://developer.vimeo.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -435,6 +527,14 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://wbsapi.withings.net` | *`[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [wordpress](https://developer.wordpress.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://public-api.wordpress.com` | *`rest/[version]/{endpoint}`*<br><br> | __default<br><br>
+#### [xing](https://dev.xing.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://api.xing.com` | *`[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
 #### [yahoo](https://developer.yahoo.com)
 Domain | Path | API
 :--- | :--- | :---
@@ -446,6 +546,10 @@ Domain | Path | API
 Domain | Path | API
 :--- | :--- | :---
 `https://www.yammer.com` | *`api/[version]/{endpoint}.[type]`*<br><br> | __default<br><br>
+#### [yandex](https://tech.yandex.com)
+Domain | Path | API
+:--- | :--- | :---
+`https://login.yandex.ru` | *`{endpoint}`*<br><br> | login<br><br>
 #### [zendesk](https://developer.zendesk.com)
 Domain | Path | API
 :--- | :--- | :---
